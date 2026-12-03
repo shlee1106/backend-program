@@ -4,8 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 
 import me.shlee.springdeveloper.dao.Article;
-
-
+import org.springframework.ui.Model;
 
 
 @Getter
@@ -22,4 +21,5 @@ public class ArticleResponse {
                 article.getContent()
         );
     }
+
 }
